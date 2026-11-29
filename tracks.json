@@ -6806,15 +6806,6 @@
  },
  {
   "artist": "beansclub",
-  "title": "one, two, three!",
-  "album": "one, two, three!",
-  "folder": "hexd",
-  "file": "hexd/one, two, three!.m4a",
-  "track": 1,
-  "year": 2023
- },
- {
-  "artist": "beansclub",
   "title": "don't turn around",
   "album": "PHOTON STRiKE COMPILATION 01 - Universe -",
   "folder": "hexd",
@@ -29793,6 +29784,681 @@
   "year": 2008
  },
  {
+  "artist": "Nautilus Pompilius",
+  "title": "Крылья",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/01. Nautilus Pompilius - Крылья.flac",
+  "track": 1,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Железнодорожник",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/02. Nautilus Pompilius - Железнодорожник.flac",
+  "track": 2,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Дыхание",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/03. Nautilus Pompilius - Дыхание.flac",
+  "track": 3,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Золотое пятно",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/04. Nautilus Pompilius - Золотое пятно.flac",
+  "track": 4,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Живая вода",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/05. Nautilus Pompilius - Живая вода.flac",
+  "track": 5,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Кто ещё",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/06. Nautilus Pompilius - Кто ещё.flac",
+  "track": 6,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Небо и трава",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/07. Nautilus Pompilius - Небо и трава.flac",
+  "track": 7,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Русский рок",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/08. Nautilus Pompilius - Русский рок.flac",
+  "track": 8,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Клетка",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/09. Nautilus Pompilius - Клетка.flac",
+  "track": 9,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Христос",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/10. Nautilus Pompilius - Христос.flac",
+  "track": 10,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Жажда",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/11. Nautilus Pompilius - Жажда.flac",
+  "track": 11,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Человек на Луне",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/12. Nautilus Pompilius - Человек на Луне.flac",
+  "track": 12,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Чугада",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/13. Nautilus Pompilius - Чугада.flac",
+  "track": 13,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Одинокая птица",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/14. Nautilus Pompilius - Одинокая птица.flac",
+  "track": 14,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Крылья (симфоническая версия)",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/15. Nautilus Pompilius - Крылья (симфоническая версия).flac",
+  "track": 15,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Бегущая вдаль",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/16. Nautilus Pompilius - Бегущая вдаль.flac",
+  "track": 16,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Белая стена",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/17. Nautilus Pompilius - Белая стена.flac",
+  "track": 17,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Заноза",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/18. Nautilus Pompilius - Заноза.flac",
+  "track": 18,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Крылья (terrorist mix)",
+  "album": "Крылья",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1995 - Крылья [2026, Отделение Выход]/19. Nautilus Pompilius - Крылья (terrorist mix).flac",
+  "track": 19,
+  "year": 1995
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Эпиграф",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/01. Nautilus Pompilius - Эпиграф.flac",
+  "track": 1,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Эта музыка будет вечной",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/02. Nautilus Pompilius - Эта музыка будет вечной.flac",
+  "track": 2,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Казанова",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/03. Nautilus Pompilius - Казанова.flac",
+  "track": 3,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Праздник общей беды",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/04. Nautilus Pompilius - Праздник общей беды.flac",
+  "track": 4,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Взгляд с экрана",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/05. Nautilus Pompilius - Взгляд с экрана.flac",
+  "track": 5,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Хлоп-хлоп",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/06. Nautilus Pompilius - Хлоп-хлоп.flac",
+  "track": 6,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Шар цвета хаки",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/07. Nautilus Pompilius - Шар цвета хаки.flac",
+  "track": 7,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Наша семья",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/08. Nautilus Pompilius - Наша семья.flac",
+  "track": 8,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Рвать ткань",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/09. Nautilus Pompilius - Рвать ткань.flac",
+  "track": 9,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Всего лишь быть",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/10. Nautilus Pompilius - Всего лишь быть.flac",
+  "track": 10,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Скованные одной цепью",
+  "album": "Разлука",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1986 - Разлука [2024, Отделение Выход]/11. Nautilus Pompilius - Скованные одной цепью.flac",
+  "track": 11,
+  "year": 1986
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Тутанхамон",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/01. Nautilus Pompilius - Тутанхамон.flac",
+  "track": 1,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Титаник",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/02. Nautilus Pompilius - Титаник.flac",
+  "track": 2,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Утро Полины",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/03. Nautilus Pompilius - Утро Полины.flac",
+  "track": 3,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Негодяй и ангел",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/04. Nautilus Pompilius - Негодяй и ангел.flac",
+  "track": 4,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "К Элоизе",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/05. Nautilus Pompilius - К Элоизе.flac",
+  "track": 5,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Воздух",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/06. Nautilus Pompilius - Воздух.flac",
+  "track": 6,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Колёса любви",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/07. Nautilus Pompilius - Колёса любви.flac",
+  "track": 7,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "20 000",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/08. Nautilus Pompilius - 20 000.flac",
+  "track": 8,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Зверь",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/09. Nautilus Pompilius - Зверь.flac",
+  "track": 9,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "К Элоизе (длинная версия)",
+  "album": "Титаник (CD 1)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/10. Nautilus Pompilius - К Элоизе (длинная версия).flac",
+  "track": 10,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Воздух",
+  "album": "Титаник (CD 2)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/03. Nautilus Pompilius - Воздух.flac",
+  "track": 3,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Колёса любви",
+  "album": "Титаник (CD 2)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/04. Nautilus Pompilius - Колёса любви.flac",
+  "track": 4,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Негодяй и ангел",
+  "album": "Титаник (CD 2)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/06. Nautilus Pompilius - Негодяй и ангел.flac",
+  "track": 6,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Зверь",
+  "album": "Титаник (CD 2)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/07. Nautilus Pompilius - Зверь.flac",
+  "track": 7,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Труби, Гавриил!",
+  "album": "Титаник (CD 2)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/08. Nautilus Pompilius - Труби, Гавриил!.flac",
+  "track": 8,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Умершие во сне",
+  "album": "Титаник (CD 2)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/09. Nautilus Pompilius - Умершие во сне.flac",
+  "track": 9,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Абсолютное белое",
+  "album": "Титаник (CD 2)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/10. Nautilus Pompilius - Абсолютное белое.flac",
+  "track": 10,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Тутанхамон (dance mix)",
+  "album": "Титаник (CD 2)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1994 - Титаник [2022, Отделение Выход]/11. Nautilus Pompilius - Тутанхамон (dance mix).flac",
+  "track": 11,
+  "year": 1994
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Монгольская степь",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/01. Nautilus Pompilius - Монгольская степь.flac",
+  "track": 1,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Эти реки",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/02. Nautilus Pompilius - Эти реки.flac",
+  "track": 2,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Иван Человеков",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/03. Nautilus Pompilius - Иван Человеков.flac",
+  "track": 3,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Чистый бес",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/04. Nautilus Pompilius - Чистый бес.flac",
+  "track": 4,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Чужая земля",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/05. Nautilus Pompilius - Чужая земля.flac",
+  "track": 5,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Прогулки по воде",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/06. Nautilus Pompilius - Прогулки по воде.flac",
+  "track": 6,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Бесы",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/07. Nautilus Pompilius - Бесы.flac",
+  "track": 7,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Морской змей",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/08. Nautilus Pompilius - Морской змей.flac",
+  "track": 8,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "На берегу безымянной реки",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/09. Nautilus Pompilius - На берегу безымянной реки.flac",
+  "track": 9,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Летучая мышь",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/10. Nautilus Pompilius - Летучая мышь.flac",
+  "track": 10,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Монгольская степь (демо-версия)",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/11. Nautilus Pompilius - Монгольская степь (демо-версия).flac",
+  "track": 11,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Эти реки (демо-версия)",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/12. Nautilus Pompilius - Эти реки (демо-версия).flac",
+  "track": 12,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Прогулки по воде (демо-версия)",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/13. Nautilus Pompilius - Прогулки по воде (демо-версия).flac",
+  "track": 13,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Чужая земля (демо-версия)",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/14. Nautilus Pompilius - Чужая земля (демо-версия).flac",
+  "track": 14,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "На берегу безымянной реки (демо-версия)",
+  "album": "Чужая земля",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1992 - Чужая земля [2024, Отделение Выход]/15. Nautilus Pompilius - На берегу безымянной реки (демо-версия).flac",
+  "track": 15,
+  "year": 1992
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Люди на холме",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/01. Nautilus Pompilius - Люди на холме.flac",
+  "track": 1,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Во время дождя",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/02. Nautilus Pompilius - Во время дождя.flac",
+  "track": 2,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Странники в ночи",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/03. Nautilus Pompilius - Странники в ночи.flac",
+  "track": 3,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Сёстры печали",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/04. Nautilus Pompilius - Сёстры печали.flac",
+  "track": 4,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "9-ый скотч",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/05. Nautilus Pompilius - 9-ый скотч.flac",
+  "track": 5,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Три царя",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/06. Nautilus Pompilius - Три царя.flac",
+  "track": 6,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Нежный вампир",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/07. Nautilus Pompilius - Нежный вампир.flac",
+  "track": 7,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Большое сердце",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/08. Nautilus Pompilius - Большое сердце.flac",
+  "track": 8,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Атлантида",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/09. Nautilus Pompilius - Атлантида.flac",
+  "track": 9,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Бедная птица",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/10. Nautilus Pompilius - Бедная птица.flac",
+  "track": 10,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Матерь богов",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/11. Nautilus Pompilius - Матерь богов.flac",
+  "track": 11,
+  "year": 1997
+ },
+ {
+  "artist": "Nautilus Pompilius",
+  "title": "Апельсиновый день",
+  "album": "Яблокитай",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/1997 - Яблокитай [2022, Отделение Выход]/12. Nautilus Pompilius - Апельсиновый день.flac",
+  "track": 12,
+  "year": 1997
+ },
+ {
   "artist": "Necro Sentinel",
   "title": "Echo Resonance (Original Mix)",
   "album": "Euphoric Paradise 060",
@@ -40788,8 +41454,8 @@
   "artist": "Salem",
   "title": "Capulets",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/01 - Capulets.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/01 - Capulets.flac",
   "track": 1,
   "year": 2020
  },
@@ -40797,8 +41463,8 @@
   "artist": "Salem",
   "title": "Fires In Heaven",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/02 - Fires In Heaven.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/02 - Fires In Heaven.flac",
   "track": 2,
   "year": 2020
  },
@@ -40806,8 +41472,8 @@
   "artist": "Salem",
   "title": "Crisis",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/03 - Crisis.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/03 - Crisis.flac",
   "track": 3,
   "year": 2020
  },
@@ -40815,8 +41481,8 @@
   "artist": "Salem",
   "title": "Sears Tower",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/04 - Sears Tower.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/04 - Sears Tower.flac",
   "track": 4,
   "year": 2020
  },
@@ -40824,8 +41490,8 @@
   "artist": "Salem",
   "title": "Starfall",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/05 - Starfall.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/05 - Starfall.flac",
   "track": 5,
   "year": 2020
  },
@@ -40833,8 +41499,8 @@
   "artist": "Salem",
   "title": "Wings",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/06 - Wings.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/06 - Wings.flac",
   "track": 6,
   "year": 2020
  },
@@ -40842,8 +41508,8 @@
   "artist": "Salem",
   "title": "Red River",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/07 - Red River.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/07 - Red River.flac",
   "track": 7,
   "year": 2020
  },
@@ -40851,8 +41517,8 @@
   "artist": "Salem",
   "title": "Old Gods",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/08 - Old Gods.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/08 - Old Gods.flac",
   "track": 8,
   "year": 2020
  },
@@ -40860,8 +41526,8 @@
   "artist": "Salem",
   "title": "Braids",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/09 - Braids.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/09 - Braids.flac",
   "track": 9,
   "year": 2020
  },
@@ -40869,8 +41535,8 @@
   "artist": "Salem",
   "title": "DieWithMe",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/10 - DieWithMe.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/10 - DieWithMe.flac",
   "track": 10,
   "year": 2020
  },
@@ -40878,8 +41544,8 @@
   "artist": "Salem",
   "title": "Not Much Of A Life",
   "album": "Fires In Heaven",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2020 - Fires In Heaven/11 - Not Much Of A Life.flac",
+  "folder": "Salem",
+  "file": "Salem/2020 - Fires In Heaven/11 - Not Much Of A Life.flac",
   "track": 11,
   "year": 2020
  },
@@ -40887,8 +41553,8 @@
   "artist": "Salem",
   "title": "I'm Still in the Night",
   "album": "I'm Still in the Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2011 - I'm Still in the Night/1 - I'm Still in the Night.flac",
+  "folder": "Salem",
+  "file": "Salem/2011 - I'm Still in the Night/1 - I'm Still in the Night.flac",
   "track": 1,
   "year": 2011
  },
@@ -40896,8 +41562,8 @@
   "artist": "Salem",
   "title": "Better off Alone",
   "album": "I'm Still in the Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2011 - I'm Still in the Night/2 - Better off Alone.flac",
+  "folder": "Salem",
+  "file": "Salem/2011 - I'm Still in the Night/2 - Better off Alone.flac",
   "track": 2,
   "year": 2011
  },
@@ -40905,8 +41571,8 @@
   "artist": "Salem",
   "title": "Krawl",
   "album": "I'm Still in the Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2011 - I'm Still in the Night/3 - Krawl.flac",
+  "folder": "Salem",
+  "file": "Salem/2011 - I'm Still in the Night/3 - Krawl.flac",
   "track": 3,
   "year": 2011
  },
@@ -40914,8 +41580,8 @@
   "artist": "Salem",
   "title": "Baby Ratta",
   "album": "I'm Still in the Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2011 - I'm Still in the Night/4 - Baby Ratta.flac",
+  "folder": "Salem",
+  "file": "Salem/2011 - I'm Still in the Night/4 - Baby Ratta.flac",
   "track": 4,
   "year": 2011
  },
@@ -40923,8 +41589,8 @@
   "artist": "Salem",
   "title": "King Night",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/01 - King Night.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/01 - King Night.flac",
   "track": 1,
   "year": 2010
  },
@@ -40932,8 +41598,8 @@
   "artist": "Salem",
   "title": "Asia",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/02 - Asia.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/02 - Asia.flac",
   "track": 2,
   "year": 2010
  },
@@ -40941,8 +41607,8 @@
   "artist": "Salem",
   "title": "Frost",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/03 - Frost.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/03 - Frost.flac",
   "track": 3,
   "year": 2010
  },
@@ -40950,8 +41616,8 @@
   "artist": "Salem",
   "title": "Sick",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/04 - Sick.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/04 - Sick.flac",
   "track": 4,
   "year": 2010
  },
@@ -40959,8 +41625,8 @@
   "artist": "Salem",
   "title": "Release da Boar",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/05 - Release da Boar.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/05 - Release da Boar.flac",
   "track": 5,
   "year": 2010
  },
@@ -40968,8 +41634,8 @@
   "artist": "Salem",
   "title": "Trapdoor",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/06 - Trapdoor.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/06 - Trapdoor.flac",
   "track": 6,
   "year": 2010
  },
@@ -40977,8 +41643,8 @@
   "artist": "Salem",
   "title": "Redlights",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/07 - Redlights.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/07 - Redlights.flac",
   "track": 7,
   "year": 2010
  },
@@ -40986,8 +41652,8 @@
   "artist": "Salem",
   "title": "Hound",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/08 - Hound.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/08 - Hound.flac",
   "track": 8,
   "year": 2010
  },
@@ -40995,8 +41661,8 @@
   "artist": "Salem",
   "title": "Traxx",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/09 - Traxx.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/09 - Traxx.flac",
   "track": 9,
   "year": 2010
  },
@@ -41004,8 +41670,8 @@
   "artist": "Salem",
   "title": "Tair",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/10 - Tair.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/10 - Tair.flac",
   "track": 10,
   "year": 2010
  },
@@ -41013,8 +41679,8 @@
   "artist": "Salem",
   "title": "Killer",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/11 - Killer.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/11 - Killer.flac",
   "track": 11,
   "year": 2010
  },
@@ -41022,8 +41688,8 @@
   "artist": "Salem",
   "title": "Finna",
   "album": "King Night",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2010 - King Night/12 - Finna.flac",
+  "folder": "Salem",
+  "file": "Salem/2010 - King Night/12 - Finna.flac",
   "track": 12,
   "year": 2010
  },
@@ -41031,8 +41697,8 @@
   "artist": "Salem",
   "title": "OhK",
   "album": "OhK",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2009 - OhK/1 - OhK.flac",
+  "folder": "Salem",
+  "file": "Salem/2009 - OhK/1 - OhK.flac",
   "track": 1,
   "year": 2009
  },
@@ -41040,8 +41706,8 @@
   "artist": "Salem",
   "title": "Sweat (I)",
   "album": "OhK",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2009 - OhK/2 - Sweat (I).flac",
+  "folder": "Salem",
+  "file": "Salem/2009 - OhK/2 - Sweat (I).flac",
   "track": 2,
   "year": 2009
  },
@@ -41049,8 +41715,8 @@
   "artist": "Salem",
   "title": "Lucy Fur",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/01 - Lucy Fur.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/01 - Lucy Fur.flac",
   "track": 1,
   "year": 2026
  },
@@ -41058,8 +41724,8 @@
   "artist": "Salem",
   "title": "Snakes",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/02 - Snakes.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/02 - Snakes.flac",
   "track": 2,
   "year": 2026
  },
@@ -41067,8 +41733,8 @@
   "artist": "Salem",
   "title": "Tent",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/03 - Tent.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/03 - Tent.flac",
   "track": 3,
   "year": 2026
  },
@@ -41076,8 +41742,8 @@
   "artist": "Salem",
   "title": "Withoutu",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/04 - Withoutu.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/04 - Withoutu.flac",
   "track": 4,
   "year": 2026
  },
@@ -41085,8 +41751,8 @@
   "artist": "Salem",
   "title": "Red Dragon",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/05 - Red Dragon.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/05 - Red Dragon.flac",
   "track": 5,
   "year": 2026
  },
@@ -41094,8 +41760,8 @@
   "artist": "Salem",
   "title": "Vampyre",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/06 - Vampyre.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/06 - Vampyre.flac",
   "track": 6,
   "year": 2026
  },
@@ -41103,8 +41769,8 @@
   "artist": "Salem",
   "title": "Salt lick",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/07 - Salt lick.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/07 - Salt lick.flac",
   "track": 7,
   "year": 2026
  },
@@ -41112,8 +41778,8 @@
   "artist": "Salem",
   "title": "Kin",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/08 - Kin.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/08 - Kin.flac",
   "track": 8,
   "year": 2026
  },
@@ -41121,8 +41787,8 @@
   "artist": "Salem",
   "title": "$or3$",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/09 - $or3$.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/09 - $or3$.flac",
   "track": 9,
   "year": 2026
  },
@@ -41130,8 +41796,8 @@
   "artist": "Salem",
   "title": "Down2 da river",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/10 - Down2 da river.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/10 - Down2 da river.flac",
   "track": 10,
   "year": 2026
  },
@@ -41139,8 +41805,8 @@
   "artist": "Salem",
   "title": "The Winner",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/11 - The Winner.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/11 - The Winner.flac",
   "track": 11,
   "year": 2026
  },
@@ -41148,8 +41814,8 @@
   "artist": "Salem",
   "title": "Babyboi",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/12 - Babyboi.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/12 - Babyboi.flac",
   "track": 12,
   "year": 2026
  },
@@ -41157,8 +41823,8 @@
   "artist": "Salem",
   "title": "Piggyhog",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/13 - Piggyhog.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/13 - Piggyhog.flac",
   "track": 13,
   "year": 2026
  },
@@ -41166,8 +41832,8 @@
   "artist": "Salem",
   "title": "Hoer",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/14 - Hoer.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/14 - Hoer.flac",
   "track": 14,
   "year": 2026
  },
@@ -41175,8 +41841,8 @@
   "artist": "Salem",
   "title": "Every Mothers Son",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/15 - Every Mothers Son.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/15 - Every Mothers Son.flac",
   "track": 15,
   "year": 2026
  },
@@ -41184,8 +41850,8 @@
   "artist": "Salem",
   "title": "Everyday",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/16 - Everyday.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/16 - Everyday.flac",
   "track": 16,
   "year": 2026
  },
@@ -41193,8 +41859,8 @@
   "artist": "Salem",
   "title": "Hoodrych",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/17 - Hoodrych.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/17 - Hoodrych.flac",
   "track": 17,
   "year": 2026
  },
@@ -41202,8 +41868,8 @@
   "artist": "Salem",
   "title": "Blood Brothers",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/18 - Blood Brothers.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/18 - Blood Brothers.flac",
   "track": 18,
   "year": 2026
  },
@@ -41211,8 +41877,8 @@
   "artist": "Salem",
   "title": "Sex",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/19 - Sex.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/19 - Sex.flac",
   "track": 19,
   "year": 2026
  },
@@ -41220,8 +41886,8 @@
   "artist": "Salem",
   "title": "Dance4Me",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/20 - Dance4Me.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/20 - Dance4Me.flac",
   "track": 20,
   "year": 2026
  },
@@ -41229,8 +41895,8 @@
   "artist": "Salem",
   "title": "laint",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/21 - laint.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/21 - laint.flac",
   "track": 21,
   "year": 2026
  },
@@ -41238,8 +41904,8 @@
   "artist": "Salem",
   "title": "Theboybysea",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/22 - Theboybysea.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/22 - Theboybysea.flac",
   "track": 22,
   "year": 2026
  },
@@ -41247,8 +41913,8 @@
   "artist": "Salem",
   "title": "Haffa",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/23 - Haffa.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/23 - Haffa.flac",
   "track": 23,
   "year": 2026
  },
@@ -41256,8 +41922,8 @@
   "artist": "Salem",
   "title": "You don't have to be pretty anymore",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/24 - You don't have to be pretty anymore.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/24 - You don't have to be pretty anymore.flac",
   "track": 24,
   "year": 2026
  },
@@ -41265,8 +41931,8 @@
   "artist": "Salem",
   "title": "Drive by",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/25 - Drive by.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/25 - Drive by.flac",
   "track": 25,
   "year": 2026
  },
@@ -41274,8 +41940,8 @@
   "artist": "Salem",
   "title": "Dirty poor",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/26 - Dirty poor.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/26 - Dirty poor.flac",
   "track": 26,
   "year": 2026
  },
@@ -41283,8 +41949,8 @@
   "artist": "Salem",
   "title": "Vomit",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/27 - Vomit.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/27 - Vomit.flac",
   "track": 27,
   "year": 2026
  },
@@ -41292,8 +41958,8 @@
   "artist": "Salem",
   "title": "Daughter",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/28 - Daughter.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/28 - Daughter.flac",
   "track": 28,
   "year": 2026
  },
@@ -41301,8 +41967,8 @@
   "artist": "Salem",
   "title": "Rip joni jarvis & chinese",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/29 - Rip joni jarvis & chinese.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/29 - Rip joni jarvis & chinese.flac",
   "track": 29,
   "year": 2026
  },
@@ -41310,8 +41976,8 @@
   "artist": "Salem",
   "title": "OutsideDaNight",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/30 - OutsideDaNight.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/30 - OutsideDaNight.flac",
   "track": 30,
   "year": 2026
  },
@@ -41319,8 +41985,8 @@
   "artist": "Salem",
   "title": "Dirt",
   "album": "Red Dragon",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2026 - Red Dragon/31 - Dirt.flac",
+  "folder": "Salem",
+  "file": "Salem/2026 - Red Dragon/31 - Dirt.flac",
   "track": 31,
   "year": 2026
  },
@@ -41328,8 +41994,8 @@
   "artist": "Salem",
   "title": "Redlights",
   "album": "Water",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2008 - Water/1 - Redlights.flac",
+  "folder": "Salem",
+  "file": "Salem/2008 - Water/1 - Redlights.flac",
   "track": 1,
   "year": 2008
  },
@@ -41337,8 +42003,8 @@
   "artist": "Salem",
   "title": "Water",
   "album": "Water",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2008 - Water/2 - Water.flac",
+  "folder": "Salem",
+  "file": "Salem/2008 - Water/2 - Water.flac",
   "track": 2,
   "year": 2008
  },
@@ -41346,8 +42012,8 @@
   "artist": "Salem",
   "title": "Skullcrush",
   "album": "Water",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2008 - Water/3 - Skullcrush.flac",
+  "folder": "Salem",
+  "file": "Salem/2008 - Water/3 - Skullcrush.flac",
   "track": 3,
   "year": 2008
  },
@@ -41355,8 +42021,8 @@
   "artist": "Salem",
   "title": "Whenusleep",
   "album": "Water",
-  "folder": "Witch House",
-  "file": "Witch House/Salem/2008 - Water/4 - Whenusleep.flac",
+  "folder": "Salem",
+  "file": "Salem/2008 - Water/4 - Whenusleep.flac",
   "track": 4,
   "year": 2008
  },
@@ -43470,6 +44136,15 @@
   "file": "Sidewalks And Skeletons/Albums/2014 - FUTURE GHOSTS/13 - The Beginning.mp3",
   "track": 13,
   "year": 2014
+ },
+ {
+  "artist": "Sidewalks and Skeletons",
+  "title": "Leaving",
+  "album": "Leaving",
+  "folder": "Sidewalks And Skeletons",
+  "file": "Sidewalks And Skeletons/Singles/Sidewalks and Skeletons - 2015-04-24. Leaving/01 Leaving.flac",
+  "track": 1,
+  "year": 2015
  },
  {
   "artist": "sidewalks and skeletons",
@@ -55474,6 +56149,762 @@
   "track": 316
  },
  {
+  "artist": "Бутусов и Deadушки",
+  "title": "Настасья",
+  "album": "Настасья (CDMS)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Настасья (CDMS, ФГ Никитин HH-08CD-00, RUS)/01 - Настасья.m4a",
+  "track": 1,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Том",
+  "album": "Настасья (CDMS)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Настасья (CDMS, ФГ Никитин HH-08CD-00, RUS)/02 - Том.m4a",
+  "track": 2,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Гибралтар-Лабрадор",
+  "album": "Настасья (CDMS)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Настасья (CDMS, ФГ Никитин HH-08CD-00, RUS)/03 - Гибралтар-Лабрадор.m4a",
+  "track": 3,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Настасья (версия)",
+  "album": "Настасья (CDMS)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Настасья (CDMS, ФГ Никитин HH-08CD-00, RUS)/04 - Настасья (версия).m4a",
+  "track": 4,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Гибралтар-Лабрадор (ремикс)",
+  "album": "Настасья (CDMS)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Настасья (CDMS, ФГ Никитин HH-08CD-00, RUS)/05 - Гибралтар-Лабрадор (ремикс).m4a",
+  "track": 5,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Десять шагов",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/01 - Десять шагов.m4a",
+  "track": 1,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Том ждёт",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/02 - Том ждёт.m4a",
+  "track": 2,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Кошка, чашка, муха и лапоть",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/03 - Кошка, чашка, муха и лапоть.m4a",
+  "track": 3,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Триллипут",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/04 - Триллипут.m4a",
+  "track": 4,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Моя звезда",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/05 - Моя звезда.m4a",
+  "track": 5,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Вот тогда любовь моя",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/06 - Вот тогда любовь моя.m4a",
+  "track": 6,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Настасья",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/07 - Настасья.m4a",
+  "track": 7,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Патри-парти",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/08 - Патри-парти.m4a",
+  "track": 8,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Запасные сны",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/09 - Запасные сны.m4a",
+  "track": 9,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Deadушки",
+  "title": "Элизобарра-торр",
+  "album": "Элизобарра-Торр",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2000 - Бутусов и Deadушки - Элизобарра-Торр (2000, ФГ Никитин НН-17CD-01, RUS)/10 - Элизобарра-торр.m4a",
+  "track": 10,
+  "year": 2000
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Дума об Уйме студиозуса Вагнера",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/01 - Дума об Уйме студиозуса Вагнера.m4a",
+  "track": 1,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Дух Назойливый",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/02 - Дух Назойливый.m4a",
+  "track": 2,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Швайнехунде",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/03 - Швайнехунде.m4a",
+  "track": 3,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Квазифольклорная зомбическая",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/04 - Квазифольклорная зомбическая.m4a",
+  "track": 4,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "В генеральный час уборки",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/05 - В генеральный час уборки.m4a",
+  "track": 5,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Пещерный гимн Пернатого Змея",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/06 - Пещерный гимн Пернатого Змея.m4a",
+  "track": 6,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Моление о тишине Золотой Рыбки",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/07 - Моление о тишине Золотой Рыбки.m4a",
+  "track": 7,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "In Vitro",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/08 - In Vitro.m4a",
+  "track": 8,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Вассар и Масса",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/09 - Вассар и Масса.m4a",
+  "track": 9,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Заговор против херочувствия",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/10 - Заговор против херочувствия.m4a",
+  "track": 10,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "История Кентавра и Всадницы",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/11 - История Кентавра и Всадницы.m4a",
+  "track": 11,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Чёрный пудель",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/12 - Чёрный пудель.m4a",
+  "track": 12,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и Каспарян",
+  "title": "Письмо Махатме",
+  "album": "НеЗаконНоРожденный альхимик доктор Фауст пернатый змей",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Бутусов и Каспарян - НеЗаконНоРожденный (RDM CDRDM 707181, EU)/13 - Письмо Махатме.m4a",
+  "track": 13,
+  "year": 1997
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Антарктида",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/01 - Антарктида.m4a",
+  "track": 1,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "На лианах",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/02 - На лианах.m4a",
+  "track": 2,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "В подводных лесах",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/03 - В подводных лесах.m4a",
+  "track": 3,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Брунгильда",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/04 - Брунгильда.m4a",
+  "track": 4,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Гамбург",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/05 - Гамбург.m4a",
+  "track": 5,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Куклы мадам Манделип",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/06 - Куклы мадам Манделип.m4a",
+  "track": 6,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Женщина в метро",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/07 - Женщина в метро.m4a",
+  "track": 7,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Мама научи...",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/08 - Мама научи....m4a",
+  "track": 8,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Мауна Лоа",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/09 - Мауна Лоа.m4a",
+  "track": 9,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Собака Баскервилей",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/10 - Собака Баскервилей.m4a",
+  "track": 10,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Утопленник",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/11 - Утопленник.m4a",
+  "track": 11,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и музыканты группы Кино",
+  "title": "Кони Йото",
+  "album": "Звёздный Падл",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Бутусов и Музыканты Группы Кино - Звездный Падл (ФГ Никитин HH-48CD-01, RUS)/12 - Кони Йото.m4a",
+  "track": 12,
+  "year": 2001
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Герои",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/01 - Герои.m4a",
+  "track": 1,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Кровавая река",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/02 - Кровавая река.m4a",
+  "track": 2,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Идиот",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/03 - Идиот.m4a",
+  "track": 3,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "К ангелам",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/04 - К ангелам.m4a",
+  "track": 4,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "1915",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/05 - 1915.m4a",
+  "track": 5,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Чудное мгновенье",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/06 - Чудное мгновенье.m4a",
+  "track": 6,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Чудное мгновенье 2",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/07 - Чудное мгновенье 2.m4a",
+  "track": 7,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Дети сидят в интернете",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/08 - Дети сидят в интернете.m4a",
+  "track": 8,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Если я стану рыбой",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/09 - Если я стану рыбой.m4a",
+  "track": 9,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Аллилуия, София!",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/10 - Аллилуия, София!.m4a",
+  "track": 10,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Вечное молчание",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/11 - Вечное молчание.m4a",
+  "track": 11,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Звезда небосвода",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/12 - Звезда небосвода.m4a",
+  "track": 12,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Поэт и правитель",
+  "album": "Аллилуия",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2019 - Бутусов и Орден Славы - Аллилуия (Первое Музыкальное Издательство 3436542, RUS)/13 - Поэт и правитель.m4a",
+  "track": 13,
+  "year": 2019
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "На Небе всегда кто-то есть",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/01 - На Небе всегда кто-то есть.m4a",
+  "track": 1,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Мертвец",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/02 - Мертвец.m4a",
+  "track": 2,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "О чём молчат деревья",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/03 - О чём молчат деревья.m4a",
+  "track": 3,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Город",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/04 - Город.m4a",
+  "track": 4,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Голос воды",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/05 - Голос воды.m4a",
+  "track": 5,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Родом из рая",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/06 - Родом из рая.m4a",
+  "track": 6,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Ниспошли",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/07 - Ниспошли.m4a",
+  "track": 7,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Начало",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/08 - Начало.m4a",
+  "track": 8,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Три сестры",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/09 - Три сестры.m4a",
+  "track": 9,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Орден Славы",
+  "title": "Война и мир",
+  "album": "Мертвец",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2025 - Бутусов и Орден Славы - Мертвец (WEB, Первое Музыкальное, RUS)/10 - Война и мир.m4a",
+  "track": 10,
+  "year": 2025
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Израяврай",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/01 - Израяврай.m4a",
+  "track": 1,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Нога бойца",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/02 - Нога бойца.m4a",
+  "track": 2,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Скажи мне, птица",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/03 - Скажи мне, птица.m4a",
+  "track": 3,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Исполин",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/04 - Исполин.m4a",
+  "track": 4,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Там",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/05 - Там.m4a",
+  "track": 5,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Вселенская",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/06 - Вселенская.m4a",
+  "track": 6,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Вниз головой",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/07 - Вниз головой.m4a",
+  "track": 7,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Богомол",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/08 - Богомол.m4a",
+  "track": 8,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Холода",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/09 - Холода.m4a",
+  "track": 9,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Звезда",
+  "album": "Богомол",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2008 - Бутусов и Ю-Питер - Богомол (ФГ Никитин ТФН-CD 529-08, RUS)/10 - Звезда.m4a",
+  "track": 10,
+  "year": 2008
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Сердце камня",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/01 - Сердце камня.m4a",
+  "track": 1,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Странглия",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/02 - Странглия.m4a",
+  "track": 2,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Чудеса небесны",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/03 - Чудеса небесны.m4a",
+  "track": 3,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Ерёма в ответе",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/04 - Ерёма в ответе.m4a",
+  "track": 4,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Мера",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/05 - Мера.m4a",
+  "track": 5,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Колесницегонитель",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/06 - Колесницегонитель.m4a",
+  "track": 6,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Я покидаю Землю",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/07 - Я покидаю Землю.m4a",
+  "track": 7,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Негорькая слеза",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/08 - Негорькая слеза.m4a",
+  "track": 8,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Ударная любовь",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/09 - Ударная любовь.m4a",
+  "track": 9,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Реки БэГэ",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/10 - Реки БэГэ.m4a",
+  "track": 10,
+  "year": 2003
+ },
+ {
+  "artist": "Бутусов и Ю-Питер",
+  "title": "Могилы младших сестёр",
+  "album": "Имя рек",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2003 - Бутусов и Ю-Питер - Имя Рек (Квадро-Диск KTL 03-783, RUS)/11 - Могилы младших сестёр.m4a",
+  "track": 11,
+  "year": 2003
+ },
+ {
   "artist": "Бытовая техника",
   "title": "Выбор",
   "album": "Постпанк",
@@ -56743,11 +58174,1199 @@
  },
  {
   "artist": "Вячеслав Бутусов",
+  "title": "Intro",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/01. Вячеслав Бутусов - Intro.flac",
+  "track": 1,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Эта музыка будет вечной",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/02. Вячеслав Бутусов - Эта музыка будет вечной.flac",
+  "track": 2,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Одинокая птица",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/03. Вячеслав Бутусов - Одинокая птица.flac",
+  "track": 3,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Взгляд с экрана",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/04. Вячеслав Бутусов - Взгляд с экрана.flac",
+  "track": 4,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Казанова",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/05. Вячеслав Бутусов - Казанова.flac",
+  "track": 5,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Люди",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/06. Вячеслав Бутусов - Люди.flac",
+  "track": 6,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Титаник",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/07. Вячеслав Бутусов - Титаник.flac",
+  "track": 7,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Синоптики",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/08. Вячеслав Бутусов - Синоптики.flac",
+  "track": 8,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Зверь",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/09. Вячеслав Бутусов - Зверь.flac",
+  "track": 9,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Доктор твоего тела",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/10. Вячеслав Бутусов - Доктор твоего тела.flac",
+  "track": 10,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Бриллиантовые дороги",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/11. Вячеслав Бутусов - Бриллиантовые дороги.flac",
+  "track": 11,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Дыхание",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/12. Вячеслав Бутусов - Дыхание.flac",
+  "track": 12,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Скованные одной цепью",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/13. Вячеслав Бутусов - Скованные одной цепью.flac",
+  "track": 13,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Я хочу быть с тобой",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/14. Вячеслав Бутусов - Я хочу быть с тобой.flac",
+  "track": 14,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Прощальное письмо",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/15. Вячеслав Бутусов - Прощальное письмо.flac",
+  "track": 15,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Гудбай, Америка! (Прощальное письмо, 2021)",
+  "album": "Гудбай, Америка!",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2017 - Гудбай, Америка! [2022, Отделение Выход]/16. Вячеслав Бутусов - Гудбай, Америка! (Прощальное письмо, 2021).flac",
+  "track": 16,
+  "year": 2017
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Зверь",
+  "album": "Зверь (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2021 - Вячеслав Бутусов - Зверь (WEB Single, Первое Музыкальное, RUS)/01 - Зверь.m4a",
+  "track": 1,
+  "year": 2021
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Мера",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/01 - Мера.m4a",
+  "track": 1,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Гибралтар-Лабрадор",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/02 - Гибралтар-Лабрадор.m4a",
+  "track": 2,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Белые пятна",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/03 - Белые пятна.m4a",
+  "track": 3,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Настасья",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/04 - Настасья.m4a",
+  "track": 4,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Моя звезда",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/05 - Моя звезда.m4a",
+  "track": 5,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Песня идущего домой",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/06 - Песня идущего домой.m4a",
+  "track": 6,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Триллипут",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/07 - Триллипут.m4a",
+  "track": 7,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Ерёма в ответе",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/08 - Ерёма в ответе.m4a",
+  "track": 8,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Кошка, чашка, муха и лапоть",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/09 - Кошка, чашка, муха и лапоть.m4a",
+  "track": 9,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Девушка по городу",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/10 - Девушка по городу.m4a",
+  "track": 10,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Вот тогда любовь моя",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/11 - Вот тогда любовь моя.m4a",
+  "track": 11,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Из реки",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/12 - Из реки.m4a",
+  "track": 12,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Ударная любовь",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/13 - Ударная любовь.m4a",
+  "track": 13,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Элизобарра-Торр",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/14 - Элизобарра-Торр.m4a",
+  "track": 14,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Колесницегонитель",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/15 - Колесницегонитель.m4a",
+  "track": 15,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Юпитер на страже",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/16 - Юпитер на страже.m4a",
+  "track": 16,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Эхолов (Киевская версия)",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/17 - Эхолов (Киевская версия).m4a",
+  "track": 17,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Настасья (с участием Пелагеи)",
+  "album": "Избранное",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2005 - Вячеслав Бутусов - Избранное (Компиляция, WWW Records WWW-288CD-05, RUS)/18 - Настасья (с участием Пелагеи).m4a",
+  "track": 18,
+  "year": 2005
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Ария Монаха Монсадо",
+  "album": "Мельмот-Скиталец. Ария монаха Монсадо (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2020 - Вячеслав Бутусов - Мельмот-Скиталец. Ария Монаха Монсадо (WEB Single, Первое Музыкальное, RUS)/01 - Ария Монаха Монсадо.m4a",
+  "track": 1,
+  "year": 2020
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Фея",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/01 - Фея.m4a",
+  "track": 1,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Не остановиться",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/02 - Не остановиться.m4a",
+  "track": 2,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Собаки",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/03 - Собаки.m4a",
+  "track": 3,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Головокружение",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/04 - Головокружение.m4a",
+  "track": 4,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Незаметно",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/05 - Незаметно.m4a",
+  "track": 5,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Город",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/06 - Город.m4a",
+  "track": 6,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Солнце",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/07 - Солнце.m4a",
+  "track": 7,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Будь как Будда",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/08 - Будь как Будда.m4a",
+  "track": 8,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Люблю-прощай",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/09 - Люблю-прощай.m4a",
+  "track": 9,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Выключи компьютер, детка",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/10 - Выключи компьютер, детка.m4a",
+  "track": 10,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Бесконечность",
+  "album": "Модель Для Сборки OST (2008)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2007 - Вячеслав Бутусов - Модель Для Сборки OST (2008, CD+DVD, WWW Records WWW-637CD-08, RUS)/11 - Бесконечность.m4a",
+  "track": 11,
+  "year": 2007
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Мечта",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/01 - Мечта.m4a",
+  "track": 1,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Меткий стрелок",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/02 - Меткий стрелок.m4a",
+  "track": 2,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Карандаш по стеклу",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/03 - Карандаш по стеклу.m4a",
+  "track": 3,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Посвящение 'N'",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/04 - Посвящение 'N'.m4a",
+  "track": 4,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Защити",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/05 - Защити.m4a",
+  "track": 5,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Окна друзей",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/06 - Окна друзей.m4a",
+  "track": 6,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Заповедник духа",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/07 - Заповедник духа.m4a",
+  "track": 7,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Завтра будет Солнце",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/08 - Завтра будет Солнце.m4a",
+  "track": 8,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Аэропорт (Bonus)",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/09 - Аэропорт (Bonus).m4a",
+  "track": 9,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Птицелов (Bonus)",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/10 - Птицелов (Bonus).m4a",
+  "track": 10,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Золотое кольцо (Bonus)",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/11 - Золотое кольцо (Bonus).m4a",
+  "track": 11,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Rock-N-Roll под облаками (Bonus)",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/12 - Rock-N-Roll под облаками (Bonus).m4a",
+  "track": 12,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Название в прошлом... (Bonus)",
+  "album": "Мост (2000)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1997 - Вячеслав Бутусов - Мост (2000, NP Records NPCD-00056, RUS)/13 - Название в прошлом... (Bonus).m4a",
+  "track": 13,
+  "year": 1997
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "На Небе всегда кто-то есть",
+  "album": "На Небе всегда кто-то есть (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2020 - Вячеслав Бутусов - На Небе Всегда Кто-то Есть (WEB Single, Первое Музыкальное, RUS)/01 - На Небе всегда кто-то есть.m4a",
+  "track": 1,
+  "year": 2020
+ },
+ {
+  "artist": "Вячеслав Бутусов",
   "title": "Песня идущего домой",
   "album": "Новая Коллекция",
   "folder": "Arthas",
   "file": "Arthas/Вячеслав Бутусов - Песня Идущего Домой.mp3",
   "track": 1
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Песня идущего домой",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/01 - Песня идущего домой.m4a",
+  "track": 1,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Девушка по городу",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/02 - Девушка по городу.m4a",
+  "track": 2,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Я покидаю Землю",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/03 - Я покидаю Землю.m4a",
+  "track": 3,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Белые пятна",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/04 - Белые пятна.m4a",
+  "track": 4,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Берег",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/05 - Берег.m4a",
+  "track": 5,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Бибигон-II",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/06 - Бибигон-II.m4a",
+  "track": 6,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "В.С.О.С.",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/07 - В.С.О.С..m4a",
+  "track": 7,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Песня о песне",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/08 - Песня о песне.m4a",
+  "track": 8,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Настасья",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/09 - Настасья.m4a",
+  "track": 9,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Ударная любовь",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/10 - Ударная любовь.m4a",
+  "track": 10,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Чудеса небесны",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/11 - Чудеса небесны.m4a",
+  "track": 11,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Во сне",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/12 - Во сне.m4a",
+  "track": 12,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Гибралтар-Лабрадор",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/13 - Гибралтар-Лабрадор.m4a",
+  "track": 13,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Колесницегонитель",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/14 - Колесницегонитель.m4a",
+  "track": 14,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Эхолов",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/15 - Эхолов.m4a",
+  "track": 15,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Сердце Эллина",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/16 - Сердце Эллина.m4a",
+  "track": 16,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Вот тогда любовь моя",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/17 - Вот тогда любовь моя.m4a",
+  "track": 17,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Странглия",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/18 - Странглия.m4a",
+  "track": 18,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Мера",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/19 - Мера.m4a",
+  "track": 19,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Триллипут",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/20 - Триллипут.m4a",
+  "track": 20,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Элизобарра-Торр",
+  "album": "Новая Коллекция (Лучшие Песни)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2006 - Вячеслав Бутусов - Новая Коллекция (Лучшие Песни) (Компиляция, Grand Records GRCD-454, RUS)/21 - Элизобарра-Торр.m4a",
+  "track": 21,
+  "year": 2006
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Гибралтар-Лабрадор",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/01 - Гибралтар-Лабрадор.m4a",
+  "track": 1,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Песня идущего домой",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/02 - Песня идущего домой.m4a",
+  "track": 2,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Девушка по городу",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/03 - Девушка по городу.m4a",
+  "track": 3,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Настасья",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/04 - Настасья.m4a",
+  "track": 4,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Кошка, чашка, муха и лапоть",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/05 - Кошка, чашка, муха и лапоть.m4a",
+  "track": 5,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Триллипут",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/06 - Триллипут.m4a",
+  "track": 6,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Я так любил",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/07 - Я так любил.m4a",
+  "track": 7,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Элизобарра-Торр",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/08 - Элизобарра-Торр.m4a",
+  "track": 8,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Вот тогда любовь моя",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/09 - Вот тогда любовь моя.m4a",
+  "track": 9,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Город",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/10 - Город.m4a",
+  "track": 10,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Я покидаю Землю",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/11 - Я покидаю Землю.m4a",
+  "track": 11,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Ударная любовь",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/12 - Ударная любовь.m4a",
+  "track": 12,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Эхолов",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/13 - Эхолов.m4a",
+  "track": 13,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Юпитер на страже",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/14 - Юпитер на страже.m4a",
+  "track": 14,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Белые пятна",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/15 - Белые пятна.m4a",
+  "track": 15,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Колесницегонитель",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/16 - Колесницегонитель.m4a",
+  "track": 16,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Из реки",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/17 - Из реки.m4a",
+  "track": 17,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Моя звезда",
+  "album": "Новое и Лучшее",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2010 - Вячеслав Бутусов - Новое и Лучшее (Компиляция, CDLand CDLREC 5252010CD, RUS)/18 - Моя звезда.m4a",
+  "track": 18,
+  "year": 2010
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Звёздочка",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/01 - Звёздочка.m4a",
+  "track": 1,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Вертолёт",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/02 - Вертолёт.m4a",
+  "track": 2,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Птица-паровоз",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/03 - Птица-паровоз.m4a",
+  "track": 3,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Песня о песне",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/04 - Песня о песне.m4a",
+  "track": 4,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Скважина",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/05 - Скважина.m4a",
+  "track": 5,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Звезда поэта",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/06 - Звезда поэта.m4a",
+  "track": 6,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Берег",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/07 - Берег.m4a",
+  "track": 7,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Три поросера",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/08 - Три поросера.m4a",
+  "track": 8,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Бибигон-II",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/09 - Бибигон-II.m4a",
+  "track": 9,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Венера",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/10 - Венера.m4a",
+  "track": 10,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "В.С.О.С.",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/11 - В.С.О.С..m4a",
+  "track": 11,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Конь",
+  "album": "Овалы",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/1998 - Вячеслав Бутусов - Овалы (Dana Music AXCD 5-0059, RUS)/12 - Конь.m4a",
+  "track": 12,
+  "year": 1998
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Intra",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/01 - Intra.m4a",
+  "track": 1,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Тихие игры",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/02 - Тихие игры.m4a",
+  "track": 2,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "На берегу безымянной реки",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/03 - На берегу безымянной реки.m4a",
+  "track": 3,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Все кто нёс",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/04 - Все кто нёс.m4a",
+  "track": 4,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Синоптики",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/05 - Синоптики.m4a",
+  "track": 5,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "К Элоизе",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/06 - К Элоизе.m4a",
+  "track": 6,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Берег",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/07 - Берег.m4a",
+  "track": 7,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Песня о песне",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/08 - Песня о песне.m4a",
+  "track": 8,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Звёздочка",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/09 - Звёздочка.m4a",
+  "track": 9,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Гибралтар",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/10 - Гибралтар.m4a",
+  "track": 10,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Настасья",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/11 - Настасья.m4a",
+  "track": 11,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Моя звезда",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/12 - Моя звезда.m4a",
+  "track": 12,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Прощальное письмо",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/13 - Прощальное письмо.m4a",
+  "track": 13,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Синоптики II",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/14 - Синоптики II.m4a",
+  "track": 14,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Праздник общей беды",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/15 - Праздник общей беды.m4a",
+  "track": 15,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Хлоп-хлоп",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/16 - Хлоп-хлоп.m4a",
+  "track": 16,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "One More Kiss",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/17 - One More Kiss.m4a",
+  "track": 17,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов",
+  "title": "Kontra",
+  "album": "Тихие Игры",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2001 - Вячеслав Бутусов - Тихие Игры (Русский Звук RH 027-2001, RUS)/18 - Kontra.m4a",
+  "track": 18,
+  "year": 2001
+ },
+ {
+  "artist": "Вячеслав Бутусов и Therr Maitz",
+  "title": "Мелодия (LAB с Антоном Беляевым)",
+  "album": "Мелодия (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2023 - Бутусов, Therr Maitz, Лаборатория Антона Беляева - Мелодия (WEB Single, Первое Музыкальное, RUS)/01 - Мелодия (LAB с Антоном Беляевым).m4a",
+  "track": 1,
+  "year": 2023
+ },
+ {
+  "artist": "Вячеслав Бутусов и Therr Maitz",
+  "title": "На берегу безымянной реки (LAB с Антоном Беляевым)",
+  "album": "Мелодия (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Бутусов/2023 - Бутусов, Therr Maitz, Лаборатория Антона Беляева - Мелодия (WEB Single, Первое Музыкальное, RUS)/02 - На берегу безымянной реки (LAB с Антоном Беляевым).m4a",
+  "track": 2,
+  "year": 2023
  },
  {
   "artist": "Вячеслав Бутусов/Deadушки",
@@ -73040,6 +75659,78 @@
   "track": 904
  },
  {
+  "artist": "Орден Славы",
+  "title": "The Idiot",
+  "album": "The Idiot (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2020 - Орден Славы - The Idiot (WEB Single, Первое Музыкальное, RUS)/01 - The Idiot.m4a",
+  "track": 1,
+  "year": 2020
+ },
+ {
+  "artist": "Орден Славы",
+  "title": "Город",
+  "album": "Город (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2020 - Орден Славы - Город (WEB Single, Первое Музыкальное, RUS)/01 - Город.m4a",
+  "track": 1,
+  "year": 2020
+ },
+ {
+  "artist": "Орден Славы",
+  "title": "Гудбай, Америка! 2021",
+  "album": "Гудбай, Америка! 2021 (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2021 - Орден Славы - Гудбай, Америка! 2021 (WEB Single, Первое Музыкальное, RUS)/01 - Гудбай, Америка! 2021.m4a",
+  "track": 1,
+  "year": 2021
+ },
+ {
+  "artist": "Орден Славы",
+  "title": "Мертвец",
+  "album": "Мертвец (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2021 - Орден Славы - Мертвец (WEB Single, Первое Музыкальное, RUS)/01 - Мертвец.m4a",
+  "track": 1,
+  "year": 2021
+ },
+ {
+  "artist": "Орден Славы",
+  "title": "О Чём Молчат Деревья",
+  "album": "О чём молчат деревья (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2020 - Орден Славы - О Чём Молчат Деревья (WEB Single, Первое Музыкальное, RUS)/01 - О Чём Молчат Деревья.m4a",
+  "track": 1,
+  "year": 2020
+ },
+ {
+  "artist": "Орден Славы",
+  "title": "Стриптиз",
+  "album": "Стриптиз (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2021 - Орден Славы - Стриптиз (WEB Single, Первое Музыкальное, RUS)/01 - Стриптиз.m4a",
+  "track": 1,
+  "year": 2021
+ },
+ {
+  "artist": "Орден Славы",
+  "title": "Человек-звезда",
+  "album": "Человек-звезда (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2021 - Орден Славы - Человек-Звезда (WEB Single, Первое Музыкальное, RUS)/01 - Человек-звезда.m4a",
+  "track": 1,
+  "year": 2021
+ },
+ {
+  "artist": "Орден Славы",
+  "title": "Ястребиная Свадьба",
+  "album": "Ястребиная свадьба (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Орден Славы/2020 - Орден Славы - Ястребиная Свадьба (WEB Single, Первое Музыкальное, RUS)/01 - Ястребиная Свадьба.m4a",
+  "track": 1,
+  "year": 2020
+ },
+ {
   "artist": "Осадок",
   "title": "Цветы",
   "album": "Постпанк",
@@ -80958,6 +83649,951 @@
   "folder": "Постпанк",
   "file": "Постпанк/ЭХОВОЛНА - Что_ Где_ Когда_.mp3",
   "track": 455
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "10 Шагов",
+  "album": "10 Шагов (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10 Шагов (WEB Single, RUS)/01 - 10 Шагов.m4a",
+  "track": 1,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Могилы младших сестер",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/01 - Могилы младших сестер.m4a",
+  "track": 1,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Песня идущего домой",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/02 - Песня идущего домой.m4a",
+  "track": 2,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Негорькая слеза",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/03 - Негорькая слеза.m4a",
+  "track": 3,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Девушка по Городу",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/04 - Девушка по Городу.m4a",
+  "track": 4,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Вселенская",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/05 - Вселенская.m4a",
+  "track": 5,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Терновник",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/06 - Терновник.m4a",
+  "track": 6,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Моя звезда",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/07 - Моя звезда.m4a",
+  "track": 7,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Шар цвета хаки",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/08 - Шар цвета хаки.m4a",
+  "track": 8,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Хлоп-хлоп",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/09 - Хлоп-хлоп.m4a",
+  "track": 9,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Прощальное письмо",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/10 - Прощальное письмо.m4a",
+  "track": 10,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Синоптики (bonus)",
+  "album": "10-ПИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - 10-ПИТЕР (Концерт в Крокус-Сити Холле, Москва 2011) (WEB, RUS)/11 - Синоптики (bonus).m4a",
+  "track": 11,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Аделаида",
+  "album": "Аделаида (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - Аделаида (WEB Single, RUS)/01 - Аделаида.m4a",
+  "track": 1,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Рок-н-ролл мёртв",
+  "album": "Аделаида (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - Аделаида (WEB Single, RUS)/02 - Рок-н-ролл мёртв.m4a",
+  "track": 2,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Аделаида (disco version)",
+  "album": "Аделаида (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - Аделаида (WEB Single, RUS)/03 - Аделаида (disco version).m4a",
+  "track": 3,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Битва с Магнатом",
+  "album": "Битва с Магнатом (WEB Single)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2012 - Ю-Питер - Битва с Магнатом (WEB Single, RUS)/01 - Битва с Магнатом.m4a",
+  "track": 1,
+  "year": 2012
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Потоп",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/01 - Потоп.m4a",
+  "track": 1,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Девочка-панк",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/02 - Девочка-панк.m4a",
+  "track": 2,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Чёрная птица - белые крылья",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/03 - Чёрная птица - белые крылья.m4a",
+  "track": 3,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Гудгора",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/04 - Гудгора.m4a",
+  "track": 4,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Иду к тебе",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/05 - Иду к тебе.m4a",
+  "track": 5,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Возьми меня с собой",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/06 - Возьми меня с собой.m4a",
+  "track": 6,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Всё, что нужно",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/07 - Всё, что нужно.m4a",
+  "track": 7,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Пусть будет так",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/08 - Пусть будет так.m4a",
+  "track": 8,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Прощай, мой друг",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/09 - Прощай, мой друг.m4a",
+  "track": 9,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Сияемый",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/10 - Сияемый.m4a",
+  "track": 10,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Река Небесная",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/11 - Река Небесная.m4a",
+  "track": 11,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Юпитериада",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/12 - Юпитериада.m4a",
+  "track": 12,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Апокалиптическая",
+  "album": "Гудгора",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2015 - Ю-Питер - Гудгора (United Music Group UMGCD-707, RUS)/13 - Апокалиптическая.m4a",
+  "track": 13,
+  "year": 2015
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Интро",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/01. Ю-Питер - Интро.flac",
+  "track": 1,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Одинокая птица",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/01 - Одинокая птица.m4a",
+  "track": 1,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Одинокая птица",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/02. Ю-Питер - Одинокая птица.flac",
+  "track": 2,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Отход на Север",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/02 - Отход на Север.m4a",
+  "track": 2,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Всего лишь быть",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/03 - Всего лишь быть.m4a",
+  "track": 3,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Отход на Север",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/03. Ю-Питер - Отход на Север.flac",
+  "track": 3,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Всего лишь быть",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/04. Ю-Питер - Всего лишь быть.flac",
+  "track": 4,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Тутанхамон",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/04 - Тутанхамон.m4a",
+  "track": 4,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Кто ещё",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/05 - Кто ещё.m4a",
+  "track": 5,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Тутанхамон",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/05. Ю-Питер - Тутанхамон.flac",
+  "track": 5,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Кто ещё",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/06. Ю-Питер - Кто ещё.flac",
+  "track": 6,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Титаник",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/06 - Титаник.m4a",
+  "track": 6,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Титаник",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/07. Ю-Питер - Титаник.flac",
+  "track": 7,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Утро Полины",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/07 - Утро Полины.m4a",
+  "track": 7,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Утро Полины",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/08. Ю-Питер - Утро Полины.flac",
+  "track": 8,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Хлоп-хлоп",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/08 - Хлоп-хлоп.m4a",
+  "track": 8,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Скованные одной цепью",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/09 - Скованные одной цепью.m4a",
+  "track": 9,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Хлоп-хлоп",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/09. Ю-Питер - Хлоп-хлоп.flac",
+  "track": 9,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Скованные одной цепью",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/10. Ю-Питер - Скованные одной цепью.flac",
+  "track": 10,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Я хочу быть с тобой",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/10 - Я хочу быть с тобой.m4a",
+  "track": 10,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Битва с Магнатом",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2014 - Ю-Питер - НауРок Live (WEB, Первое Музыкальное Издательство, RUS)/11 - Битва с Магнатом.m4a",
+  "track": 11,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Я хочу быть с тобой",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/11. Ю-Питер - Я хочу быть с тобой.flac",
+  "track": 11,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Битва с магнатом (бонус-трек)",
+  "album": "НауРок",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/12. Ю-Питер - Битва с магнатом (бонус-трек).flac",
+  "track": 12,
+  "year": 2014
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Ударная любовь",
+  "album": "Ударная любовь (CDS)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2001 - Ю-Питер - Ударная Любовь (CDS, ФГ Никитин HH-68CD-01, RUS)/01 - Ударная любовь.m4a",
+  "track": 1,
+  "year": 2001
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Кони Йото",
+  "album": "Ударная любовь (CDS)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2001 - Ю-Питер - Ударная Любовь (CDS, ФГ Никитин HH-68CD-01, RUS)/02 - Кони Йото.m4a",
+  "track": 2,
+  "year": 2001
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Real Name",
+  "album": "Ударная любовь (CDS)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2001 - Ю-Питер - Ударная Любовь (CDS, ФГ Никитин HH-68CD-01, RUS)/03 - Real Name.m4a",
+  "track": 3,
+  "year": 2001
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Глаза",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/01 - Глаза.m4a",
+  "track": 1,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Скалолазы",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/02 - Скалолазы.m4a",
+  "track": 2,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Это",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/03 - Это.m4a",
+  "track": 3,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Прятки",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/04 - Прятки.m4a",
+  "track": 4,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Небо земли",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/05 - Небо земли.m4a",
+  "track": 5,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Что же я такого",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/06 - Что же я такого.m4a",
+  "track": 6,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Чистый плюс",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/07 - Чистый плюс.m4a",
+  "track": 7,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Враг",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/08 - Враг.m4a",
+  "track": 8,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Цветок",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/09 - Цветок.m4a",
+  "track": 9,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Терновник",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/10 - Терновник.m4a",
+  "track": 10,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Невесомость",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/11 - Невесомость.m4a",
+  "track": 11,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Дети минут (акустика)",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/12 - Дети минут (акустика).m4a",
+  "track": 12,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Дети минут (электро)",
+  "album": "Цветы и Тернии (2011)",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2010 - Ю-Питер - Цветы и Тернии (2011, Союз, SZCD 1298-11, RUS)/13 - Дети минут (электро).m4a",
+  "track": 13,
+  "year": 2010
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Ударная любовь",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/01. Ю-Питер - Ударная любовь.flac",
+  "track": 1,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Ударная Любовь",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/01 - Ударная Любовь.m4a",
+  "track": 1,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Сердце камня",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/02. Ю-Питер - Сердце камня.flac",
+  "track": 2,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Сердце камня",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/02 - Сердце камня.m4a",
+  "track": 2,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Десять шагов",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/03. Ю-Питер - Десять шагов.flac",
+  "track": 3,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Десять шагов",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/03 - Десять шагов.m4a",
+  "track": 3,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Из рая в рай",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/04. Ю-Питер - Из рая в рай.flac",
+  "track": 4,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Израяврай",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/04 - Израяврай.m4a",
+  "track": 4,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Колесницегонитель",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/05. Ю-Питер - Колесницегонитель.flac",
+  "track": 5,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Колесницегонитель",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/05 - Колесницегонитель.m4a",
+  "track": 5,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Элизобарра-торр",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/06. Ю-Питер - Элизобарра-торр.flac",
+  "track": 6,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Элизобарра-Торр",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/06 - Элизобарра-Торр.m4a",
+  "track": 6,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Зверь",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/07. Ю-Питер - Зверь.flac",
+  "track": 7,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Зверь",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/07 - Зверь.m4a",
+  "track": 7,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "На берегу",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/08 - На берегу.m4a",
+  "track": 8,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "На берегу безымянной реки",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/08. Ю-Питер - На берегу безымянной реки.flac",
+  "track": 8,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Дети минут",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/09. Ю-Питер - Дети минут.flac",
+  "track": 9,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Дети минут",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/09 - Дети минут.m4a",
+  "track": 9,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Князь тишины",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/10. Ю-Питер - Князь тишины.flac",
+  "track": 10,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Князь тишины",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/10 - Князь тишины.m4a",
+  "track": 10,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Триллипут",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/11. Ю-Питер - Триллипут.flac",
+  "track": 11,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Триллипут",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/11 - Триллипут.m4a",
+  "track": 11,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Гибралтар - Лабрадор",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Nautilus Pompilius/2014 - НауРок [2026, Отделение Выход]/12. Ю-Питер - Гибралтар - Лабрадор.flac",
+  "track": 12,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер",
+  "title": "Гибралтар-Лабрадор",
+  "album": "Ю-11ИТЕР",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2013 - Ю-Питер - Ю-11ИТЕР (Концерт в БКЗ Октябрьский, С-Пб 2012) (WEB, RUS)/12 - Гибралтар-Лабрадор.m4a",
+  "track": 12,
+  "year": 2013
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Три Солнца",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/01 - Три Солнца.m4a",
+  "track": 1,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Птица каратель",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/02 - Птица каратель.m4a",
+  "track": 2,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Эхолов",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/03 - Эхолов.m4a",
+  "track": 3,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Белые пятна",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/04 - Белые пятна.m4a",
+  "track": 4,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Биометрия",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/05 - Биометрия.m4a",
+  "track": 5,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Песня идущего домой",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/06 - Песня идущего домой.m4a",
+  "track": 6,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Сердце Эллина",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/07 - Сердце Эллина.m4a",
+  "track": 7,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Так любил",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/08 - Так любил.m4a",
+  "track": 8,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Девушка по городу",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/09 - Девушка по городу.m4a",
+  "track": 9,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Колесницегонитель",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/10 - Колесницегонитель.m4a",
+  "track": 10,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Из реки",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/11 - Из реки.m4a",
+  "track": 11,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Во сне",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/12 - Во сне.m4a",
+  "track": 12,
+  "year": 2004
+ },
+ {
+  "artist": "Ю-Питер и Бутусов",
+  "title": "Мера (Бонус)",
+  "album": "Биографика",
+  "folder": "Вячеслав Бутусов",
+  "file": "Вячеслав Бутусов/Ю-Питер/2004 - Ю-Питер и Бутусов - Биографика (Ltd, WWW Records WWW-240CD-04, RUS)/13 - Мера (Бонус).m4a",
+  "track": 13,
+  "year": 2004
  },
  {
   "artist": "ЮГ 404",
