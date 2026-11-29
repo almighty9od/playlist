@@ -18,6 +18,7 @@
       "Где Фантом",
       "Буерак", 
       "Перемотка",
+      "Вячеслав Бутусов",
       "Алексей Вишня", 
       "Андрей Губин", 
       "niteboi", 
@@ -43,9 +44,9 @@
   };
 
   const NEW_PLAYLISTS = [
+    "Вячеслав Бутусов",
     "Sidewalks And Skeletons", 
-    "Янка", 
-    "Snow Strippers"
+    "Янка"
   ];
 
   const listEl   = document.getElementById("list");
